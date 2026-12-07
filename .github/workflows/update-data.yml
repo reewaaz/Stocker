@@ -1,0 +1,51 @@
+name: Refresh NEPSE data
+
+on:
+  schedule:
+    # NEPSE closes 15:00 NPT (UTC+5:45). Run at 17:45 NPT, Sunday–Thursday.
+    - cron: "0 12 * * 0-4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stocker-data
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Collect
+        run: python scripts/collect.py --update
+
+      - name: Validate
+        run: python scripts/validate.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "stocker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshot.json data/monthly.json
+          if git diff --cached --quiet; then
+            echo "No data changes today."
+            exit 0
+          fi
+          git commit -m "data: refresh $(date -u +%Y-%m-%d)"
+          git push

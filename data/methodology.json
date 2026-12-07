@@ -1,0 +1,88 @@
+{
+  "forecast": {
+    "title": "How the forecast is built",
+    "principles": [
+      "No point price targets. Every forecast is a range with a stated probability.",
+      "Walk-forward only: no future data ever enters a model that is scored on the past.",
+      "Every rule is benchmarked against the naive forecast (tomorrow = today) and against buy-and-hold.",
+      "Transaction costs, taxes and liquidity are stated, never assumed away.",
+      "When the model has no edge, the app says so instead of inventing a signal."
+    ],
+    "method": [
+      "Realised volatility from 20, 60 and 250-day returns, blended 30/40/30.",
+      "Drift from 20/60/120-day momentum, shrunk 70% toward zero unless trend strength is high.",
+      "Horizon returns resampled from the empirical distribution of the last 8 years, volatility-scaled to today.",
+      "Bands are p10/p50/p90 of that distribution, not a normal curve.",
+      "Direction probability is the historical frequency of positive h-day windows, tilted by the regime score."
+    ],
+    "honest_limits": [
+      "At daily horizons NEPSE is close to a random walk: directional accuracy above 55% is rare and usually vanishes out-of-sample.",
+      "The index timing backtest is the only part with a real track record. Stock scores are a ranking heuristic, not a validated alpha model.",
+      "NEPSE has no short selling, 10% circuit breakers and thin free float, so risk cannot be hedged the way it is in developed markets.",
+      "Political shocks and single regulatory circulars can invalidate any technical or fundamental signal overnight."
+    ]
+  },
+  "scoring": {
+    "short": {
+      "momentum": 30,
+      "trend": 20,
+      "liquidity": 20,
+      "setup": 15,
+      "risk": 15
+    },
+    "long": {
+      "valuation": 30,
+      "quality": 25,
+      "dividend": 15,
+      "growth": 15,
+      "balance": 15
+    },
+    "notes": [
+      "Scores are percentile ranks inside the listed universe, then blended with the weights above.",
+      "Missing inputs are dropped and the remaining weights renormalised, so a stock is never punished for a data gap.",
+      "Anything above 80 is top-decile on the measured factors. It is not a buy signal on its own.",
+      "Penalty flags (very expensive, loss-making, high NPL, one-month spike) are shown separately so they are never hidden inside the score."
+    ]
+  },
+  "sources": [
+    {
+      "name": "NEPSE",
+      "what": "Official exchange: prices, indices, turnover",
+      "url": "https://www.nepalstock.com"
+    },
+    {
+      "name": "Nepsedata",
+      "what": "Listed universe, last price, market cap by sector",
+      "url": "https://nepsedata.com"
+    },
+    {
+      "name": "Nepse Portfolio Tracker",
+      "what": "Fundamentals: EPS, P/E, P/B, ROE, NPL, capital adequacy",
+      "url": "https://nepseportfoliotracker.app"
+    },
+    {
+      "name": "Nepsense / The Nepali Investor",
+      "what": "Daily market colour and company analysis",
+      "url": "https://nepsense.com"
+    },
+    {
+      "name": "Nepal Rastra Bank",
+      "what": "Policy rates, T-bills, remittance, inflation, reserves",
+      "url": "https://www.nrb.org.np"
+    },
+    {
+      "name": "yonepse",
+      "what": "Daily quotes, month-end closes per stock, full index history",
+      "url": "https://github.com/Shubhamnpk/yonepse"
+    }
+  ],
+  "costs": {
+    "broker": "0.36%-0.40% per side for equity delivery (tiered by turnover)",
+    "sebon": "0.015% per side",
+    "dp": "Rs 25 per scrip per sell transaction",
+    "cgt_individual": "7.5% on capital gains held under 365 days, 5% at or above 365 days",
+    "cgt_institution": "10% flat",
+    "settlement": "T+2",
+    "note": "Round-trip friction is roughly 0.9-1.1% before tax. A 2% target is barely a trade."
+  }
+}

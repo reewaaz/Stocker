@@ -1,0 +1,48 @@
+{
+  "name": "Stocker — Nepal Market Intelligence",
+  "short_name": "Stocker",
+  "description": "NEPSE dashboard: trends, drivers, ranked picks, screener and honest probabilistic forecasts. Educational, not investment advice.",
+  "id": "/Stocker/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#070a0e",
+  "theme_color": "#070a0e",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["finance", "education"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Screener",
+      "url": "./#screener",
+      "description": "Browse all listed stocks"
+    },
+    {
+      "name": "Picks",
+      "url": "./#picks",
+      "description": "Ranked short and long term ideas"
+    }
+  ]
+}

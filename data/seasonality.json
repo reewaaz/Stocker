@@ -1,0 +1,24 @@
+{
+  "source": "NEPSE index monthly returns, 2004-2026 (nepsedata.com historical archive)",
+  "span": "2004-2026",
+  "ad": {
+    "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "avg": [2.3, 1.2, -1.3, 4.1, 0.6, 1.6, 8.4, -1.0, -1.6, 0.2, 2.1, 1.6],
+    "up": [14, 9, 10, 12, 12, 13, 17, 9, 10, 14, 11, 11],
+    "down": [8, 13, 12, 9, 10, 9, 5, 14, 13, 9, 12, 12]
+  },
+  "bs": {
+    "labels": ["Baishakh", "Jestha", "Asar", "Shrawan", "Bhadra", "Ashwin", "Kartik", "Mangsir", "Poush", "Magh", "Falgun", "Chaitra"],
+    "ad": ["Apr/May", "May/Jun", "Jun/Jul", "Jul/Aug", "Aug/Sep", "Sep/Oct", "Oct/Nov", "Nov/Dec", "Dec/Jan", "Jan/Feb", "Feb/Mar", "Mar/Apr"],
+    "avg": [1.2, 0.6, 5.4, 3.6, -1.3, -0.4, 0.7, 2.3, 2.5, -0.6, -0.1, 2.4],
+    "up": [10, 11, 17, 13, 9, 8, 12, 11, 17, 11, 10, 11],
+    "down": [11, 10, 4, 8, 13, 14, 11, 12, 6, 11, 12, 11]
+  },
+  "notes": [
+    "Shrawan (mid-Jul to mid-Aug) is the strongest BS month, averaging +3.6% with a 62% hit rate, thanks to the monetary-policy window and festival stocking.",
+    "Asar (mid-Jun to mid-Jul) averages +5.4% but carries year-end tax selling and fiscal-closing volatility.",
+    "Bhadra and Ashwin (mid-Aug to mid-Oct) are the weakest: Dashain-Tihar cash drain pulls money out of the market.",
+    "The July effect is the single clearest calendar signal in NEPSE history: +8.4% average, 17 up years out of 22.",
+    "Seasonality is a tilt, not a trade. It is overwhelmed by rate and liquidity cycles."
+  ]
+}

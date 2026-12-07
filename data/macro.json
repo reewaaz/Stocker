@@ -1,0 +1,138 @@
+{
+  "asOf": "2026-12-07",
+  "note": "Hand-verified macro dashboard. Update monthly after NRB monetary policy and T-bill auctions.",
+  "items": [
+    {
+      "key": "policy",
+      "label": "Policy repo rate",
+      "value": "4.25%",
+      "numeric": 4.25,
+      "unit": "%",
+      "direction": "easy",
+      "impact": "positive",
+      "note": "NRB policy corridor ceiling; liquidity remains accommodative.",
+      "source": "Nepal Rastra Bank / nepsetrading policy tracker, 2026"
+    },
+    {
+      "key": "interbank",
+      "label": "Interbank rate",
+      "value": "2.75%",
+      "numeric": 2.75,
+      "unit": "%",
+      "direction": "easy",
+      "impact": "positive",
+      "note": "Well below the 7-9% levels of the 2022-23 squeeze.",
+      "source": "NRB, Nov 2026"
+    },
+    {
+      "key": "tbill91",
+      "label": "91-day T-bill",
+      "value": "1.01%",
+      "numeric": 1.01,
+      "unit": "%",
+      "direction": "easy",
+      "impact": "positive",
+      "note": "Near-zero short rate: cash earns almost nothing parked in bills.",
+      "source": "NRB T-bill auction, Nov 2026"
+    },
+    {
+      "key": "tbill364",
+      "label": "364-day T-bill",
+      "value": "1.95%",
+      "numeric": 1.95,
+      "unit": "%",
+      "direction": "easy",
+      "impact": "positive",
+      "note": "The benchmark for equity earnings yield comparisons.",
+      "source": "NRB T-bill auction, Nov 2026"
+    },
+    {
+      "key": "deposit",
+      "label": "Bank cost of funds",
+      "value": "3.09%",
+      "numeric": 3.09,
+      "unit": "%",
+      "direction": "easy",
+      "impact": "positive",
+      "note": "Down 1.32pp y/y. Cheap funding, but credit demand is still weak.",
+      "source": "Nabil Bank FY 2082/83 disclosures"
+    },
+    {
+      "key": "cd",
+      "label": "System credit/deposit",
+      "value": "70.79%",
+      "numeric": 70.79,
+      "unit": "%",
+      "direction": "slack",
+      "impact": "neutral",
+      "note": "Banks are not fully lending: liquidity sits idle rather than multiplying.",
+      "source": "Nabil Bank FY 2082/83 / NRB"
+    },
+    {
+      "key": "cpi",
+      "label": "CPI inflation (y/y)",
+      "value": "3.62%",
+      "numeric": 3.62,
+      "unit": "%",
+      "direction": "moderate",
+      "impact": "neutral",
+      "note": "Real deposit rates are near zero, which historically pushes savers toward equities.",
+      "source": "NRB macroeconomic report, 2026"
+    },
+    {
+      "key": "remit",
+      "label": "Remittance growth",
+      "value": "+27.2%",
+      "numeric": 27.2,
+      "unit": "% y/y",
+      "direction": "strong",
+      "impact": "positive",
+      "note": "Rs 703.7bn in Q1 FY 2083/84, ~35.8% of GDP. Structural deposit fuel.",
+      "source": "NRB, Q1 FY 2083/84"
+    },
+    {
+      "key": "reserves",
+      "label": "FX reserves",
+      "value": "Rs 4.06 trn",
+      "numeric": 4.06,
+      "unit": "trn",
+      "direction": "strong",
+      "impact": "positive",
+      "note": "Covers well over a year of imports; removes BoP crisis risk.",
+      "source": "NRB, 2026"
+    },
+    {
+      "key": "mcap",
+      "label": "Market capitalisation",
+      "value": "Rs 4.50 trn",
+      "numeric": 4.5,
+      "unit": "trn",
+      "direction": "mid",
+      "impact": "neutral",
+      "note": "Around 72% of GDP, versus 82% at the 2026 peak.",
+      "source": "NEPSE / nepsedata, Dec 2026"
+    },
+    {
+      "key": "turnover",
+      "label": "Avg daily turnover",
+      "value": "Rs 4.44 bn",
+      "numeric": 4.44,
+      "unit": "bn",
+      "direction": "weak",
+      "impact": "negative",
+      "note": "One-fifth of the Rs 20bn+ days during the March 2026 rally.",
+      "source": "NEPSE weekly summary, Dec 2026"
+    },
+    {
+      "key": "growth",
+      "label": "GDP growth forecast",
+      "value": "3.7-4.1%",
+      "numeric": 4.1,
+      "unit": "%",
+      "direction": "weak",
+      "impact": "negative",
+      "note": "ADB 4.1%, World Bank 3.7% for FY 2083/84.",
+      "source": "ADB / World Bank, 2026"
+    }
+  ]
+}
