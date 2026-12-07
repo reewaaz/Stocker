@@ -86,6 +86,7 @@ export function rowsHtml(ctx, f) {
           <div style="display:flex;align-items:center;gap:6px">
             <span class="row-sym">${esc(s.symbol)}</span>
             ${s.flags?.includes("spike") ? `<span class="tag warn" style="padding:1px 4px;font-size:8px">spike</span>` : ""}
+            ${s.flags?.includes("very-expensive") ? `<span class="tag warn" style="padding:1px 4px;font-size:8px">PE!</span>` : ""}
             ${s.flags?.includes("loss-making") ? `<span class="tag bad" style="padding:1px 4px;font-size:8px">loss</span>` : ""}
           </div>
           <div class="row-name" style="max-width:180px">${esc(s.name)}</div>
